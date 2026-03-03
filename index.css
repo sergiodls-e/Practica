@@ -1,0 +1,9 @@
+#poke-table {
+    display: none;
+}
+
+/* Opcional: Centrar la imagen un poco mejor */
+#image {
+    width: 150px;
+    height: 150px;
+}
